@@ -25,6 +25,7 @@
 #define mGetClosestActorInWorld UFunctionLibrary::GetClosestActorInWorld
 #define mGetClosestActorInArray UFunctionLibrary::GetClosestActorInArray
 #define mGetActorsInRadius UFunctionLibrary::GetActorsInRadius
+#define  mIsWithinRange UFunctionLibrary::IsWithinRange
 
 #define mRandomReachablePointInRadius(start, radius, loc) UNavigationSystemV1::GetCurrent(GetWorld())->GetRandomReachablePointInRadius(start, radius, loc);
 #define mRandomPointInNavigableRadius(start, radius, loc) UNavigationSystemV1::GetCurrent(GetWorld())->GetRandomPointInNavigableRadius(start, radius, loc);
@@ -53,6 +54,11 @@ public:
 	template<class T> static T GetRandomEnum(T end);
 
 	static void SetupOverlap(UShapeComponent* comp);
+
+	static bool IsWithinRange(const FVector& locationA, const FVector& locationB, float distance)
+	{
+		return FVector::Dist(locationA, locationB) < distance;
+	}
 };
 
 inline FColor UFunctionLibrary::InvertColorRGB(FColor original) {

@@ -50,11 +50,12 @@ void ARespawnPoint::SpawnTeam()
 		if (IsValid(npc))
 		{
 			npc->SetTeam(GetTeam());
-			ADroneBaseAI* aiCon = GetWorld()->SpawnActor<ADroneBaseAI>(ADroneBaseAI::StaticClass());
+			npc->SpawnDefaultController();
+		/*	ADroneBaseAI* aiCon = GetWorld()->SpawnActor<ADroneBaseAI>(ADroneBaseAI::StaticClass());
 			if (IsValid(aiCon))
 			{
 				aiCon->Possess(npc);
-			}
+			}*/
 		}
 	}
 }

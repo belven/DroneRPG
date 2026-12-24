@@ -41,8 +41,6 @@ bool UObjectiveLocationQueryTest::CanNavigateToPoint(ACharacter* character, cons
 
 void UObjectiveLocationQueryTest::RunTest(FEnvQueryInstance& QueryInstance) const
 {
-	//Super::RunTest(QueryInstance);
-
 	// Query Owner will be the controller that ran the query
 	AAIController* QueryOwner = Cast<AAIController>(QueryInstance.Owner.Get());
 	if (!IsValid(QueryOwner))

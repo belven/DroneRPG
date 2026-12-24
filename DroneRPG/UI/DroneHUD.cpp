@@ -1,13 +1,11 @@
 #include "DroneHUD.h"
 #include <Kismet/GameplayStatics.h>
-
 #include "DroneRPG/DroneRPG.h"
 #include "DroneRPG/Components/HealthComponent.h"
 #include "DroneRPG/Components/ObjectiveComponent.h"
 #include "DroneRPG/Controllers/DroneBaseAI.h"
 #include "DroneRPG/Utilities/FunctionLibrary.h"
 #include "DroneRPG/GameModes/DroneRPGGameMode.h"
-#include "DroneRPG/LevelActors/Objective.h"
 #include "DroneRPG/Utilities/CombatClasses.h"
 
 UCombatantComponent* ADroneHUD::GetCombatantComponent()

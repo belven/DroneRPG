@@ -4,6 +4,7 @@
 #include "Components/DecalComponent.h"
 #include "Components/HealthComponent.h"
 #include "Components/CombatantComponent.h"
+#include "Controllers/DroneBaseAI.h"
 #include "Engine/World.h"
 #include "GameModes/DroneRPGGameMode.h"
 #include "LevelActors/RespawnPoint.h"
@@ -14,6 +15,8 @@
 
 ADroneRPGCharacter::ADroneRPGCharacter() : Super()
 {
+	AIControllerClass = ADroneBaseAI::StaticClass();
+	
 	// Set size for player capsule
 	static ConstructorHelpers::FObjectFinder<UStaticMesh> DroneMesh(TEXT("StaticMesh'/Game/TopDownCPP/Models/Drone.Drone'"));
 
